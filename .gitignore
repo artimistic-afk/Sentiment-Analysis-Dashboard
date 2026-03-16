@@ -1,0 +1,10 @@
+venv/
+data/Reviews.csv
+data/processed_reviews.csv
+data/database.sqlite
+data/hashes
+__pycache__/
+*.pyc
+.env
+*.bin
+*.pt
